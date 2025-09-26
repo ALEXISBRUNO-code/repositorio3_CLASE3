@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Operaciones {
     public static void main(String[] args) {
-        int n1, n2, suma, resta;
+        int n1, n2, suma, promedio;
 
         Scanner lectura = new Scanner(System.in);
 
@@ -15,9 +15,9 @@ public class Operaciones {
         n2 = lectura.nextInt();
 
         suma = n1 + n2;
-        resta = n1 - n2;
+        promedio = suma/2;
 
         System.out.println("LA SUMA ES: " + suma);
-        System.out.println("LA RESTA ES: " + resta);
+        System.out.println("EL promedio ES: " + promedio);
     }
 }
